@@ -31,7 +31,7 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Build Android APK
+      - name: Build APK
         working-directory: project/GoldHFTMobile
         run: gradle assembleDebug
 
